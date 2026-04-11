@@ -1,14 +1,14 @@
-# Sentiment Analysis of ChatGPT Reviews using Deep Learning Models
+### Sentiment Analysis of ChatGPT Reviews using Deep Learning Models
 
 ## Overview
 This project focuses on performing sentiment analysis on user reviews of ChatGPT. The goal is to classify reviews into three sentiment categories: Negative (1-2 stars), Neutral (3 stars), and Positive (4-5 stars). The project employs various deep learning models, including Recurrent Neural Networks (RNN), Long Short-Term Memory (LSTM), Gated Recurrent Units (GRU) with attention mechanisms, and BERT (Bidirectional Encoder Representations from Transformers).
 
-## Dataset
+### Dataset
 - **Source**: `ChatGPT_Reviews.csv`
 - **Description**: The dataset contains user reviews and ratings for ChatGPT. It includes columns for reviews and ratings.
 - **Preprocessing**: Text cleaning (lowercasing, removing punctuation, numbers, stopwords, lemmatization), handling missing values, and encoding sentiments.
 
-## Technologies Used
+### Technologies Used
 - **Programming Language**: Python
 - **Libraries**:
   - Data Manipulation: Pandas, NumPy
