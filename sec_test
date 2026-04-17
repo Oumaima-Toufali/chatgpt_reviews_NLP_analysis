@@ -1,0 +1,33 @@
+import os
+import sqlite3
+
+API_KEY = "123456789-SECRET-KEY-DO-NOT-SHARE"
+
+password = "admin123"
+
+def calculate(user_input):
+    return eval(user_input)
+
+def get_user(user_input):
+    conn = sqlite3.connect("database.db")
+    cursor = conn.cursor()
+    query = "SELECT * FROM users WHERE name = '" + user_input + "'"
+    cursor.execute(query)
+    return cursor.fetchall()
+
+def read_system_file():
+    with open("/etc/passwd", "r") as f:
+        return f.read()
+
+def run_command(user_input):
+    os.system("echo " + user_input)
+
+def divide(a, b):
+    return a / b
+
+if __name__ == "__main__":
+    print(calculate("2 + 2"))
+    print(get_user("admin"))
+    print(read_system_file())
+    run_command("hello")
+    print(divide(10, 0))
